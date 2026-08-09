@@ -43,8 +43,6 @@ This was developed as my final Open-Ended Lab project for the Object-Oriented Pr
 ![Add Patient Form](screenshots/add-patient.png)
 ![Patient TableView](screenshots/table-view.png)
 
-*(Add your actual screenshots into a `screenshots` folder in this repo and match the filenames above, or update them to whatever you name your images.)*
-
 ## How to Run
 
 1. Clone this repository:
