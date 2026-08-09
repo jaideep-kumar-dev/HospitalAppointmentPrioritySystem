@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<StackPane xmlns="http://javafx.com/javafx/17"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.hospital.AddPatientController"
+           style="-fx-background-color: linear-gradient(to bottom right, #E3F2FD, #FFFFFF);">
+
+    <ScrollPane fitToWidth="true"
+                style="-fx-background: transparent;
+                       -fx-background-color: transparent;
+                       -fx-padding: 20;">
+
+        <StackPane minHeight="700">
+            <VBox alignment="CENTER" spacing="15"
+                  style="-fx-background-color: white;
+                         -fx-padding: 40;
+                         -fx-background-radius: 20;
+                         -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 25, 0, 0, 8);
+                         -fx-max-width: 520;
+                         -fx-min-width: 520;"
+                  StackPane.alignment="CENTER">
+
+                <Label text="✚"
+                       style="-fx-font-size: 35px;
+                              -fx-text-fill: #E53935;"/>
+
+                <Label text="ADD NEW PATIENT"
+                       style="-fx-font-size: 16px;
+                              -fx-font-weight: bold;
+                              -fx-text-fill: #1A3C5E;"/>
+
+                <Separator style="-fx-opacity: 0.3;"/>
+
+                <HBox alignment="CENTER" spacing="10">
+                    <Label text="Patient ID:"
+                           style="-fx-font-size: 13px;
+                                  -fx-font-weight: bold;
+                                  -fx-text-fill: #1A3C5E;"/>
+                    <Label fx:id="patientIdLabel"
+                           text="Auto Generated"
+                           style="-fx-font-size: 13px;
+                                  -fx-text-fill: #E53935;
+                                  -fx-font-weight: bold;"/>
+                </HBox>
+
+                <Separator style="-fx-opacity: 0.3;"/>
+
+                <VBox spacing="5" alignment="CENTER_LEFT" maxWidth="400">
+                    <Label text="Patient Type *"
+                           style="-fx-font-size: 12px;
+                                  -fx-text-fill: #E53935;
+                                  -fx-font-weight: bold;"/>
+                    <ComboBox fx:id="typeBox"
+                              onAction="#handleTypeChange"
+                              promptText="Select Type"
+                              style="-fx-pref-width: 400;"/>
+                </VBox>
+
+                <VBox spacing="5" alignment="CENTER_LEFT" maxWidth="400">
+                    <Label text="Full Name *"
+                           style="-fx-font-size: 12px;
+                                  -fx-text-fill: #E53935;
+                                  -fx-font-weight: bold;"/>
+                    <TextField fx:id="nameField"
+                               promptText="Enter Patient Name"
+                               style="-fx-pref-width: 400;
+                                      -fx-padding: 10;
+                                      -fx-font-size: 13px;
+                                      -fx-background-radius: 8;
+                                      -fx-border-color: #90CAF9;
+                                      -fx-border-radius: 8;
+                                      -fx-border-width: 1.5;"/>
+                </VBox>
+
+                <VBox spacing="5" alignment="CENTER_LEFT" maxWidth="400">
+                    <Label text="Gender *"
+                           style="-fx-font-size: 12px;
+                                  -fx-text-fill: #E53935;
+                                  -fx-font-weight: bold;"/>
+                    <ComboBox fx:id="genderBox"
+                              promptText="Select Gender"
+                              style="-fx-pref-width: 400;"/>
+                </VBox>
+
+                <VBox spacing="5" alignment="CENTER_LEFT" maxWidth="400">
+                    <Label text="Condition *"
+                           style="-fx-font-size: 12px;
+                                  -fx-text-fill: #E53935;
+                                  -fx-font-weight: bold;"/>
+                    <ComboBox fx:id="conditionBox"
+                              promptText="Select Condition"
+                              style="-fx-pref-width: 400;"/>
+                </VBox>
+
+                <VBox spacing="5" alignment="CENTER_LEFT" maxWidth="400">
+                    <Label text="Case Type *"
+                           style="-fx-font-size: 12px;
+                                  -fx-text-fill: #E53935;
+                                  -fx-font-weight: bold;"/>
+                    <ComboBox fx:id="caseTypeBox"
+                              promptText="Select Case Type"
+                              style="-fx-pref-width: 400;"/>
+                </VBox>
+
+                <VBox spacing="5" alignment="CENTER_LEFT" maxWidth="400">
+                    <Label text="Age"
+                           style="-fx-font-size: 12px;
+                                  -fx-text-fill: #5B7FA6;"/>
+                    <TextField fx:id="ageField"
+                               promptText="Enter Age"
+                               style="-fx-pref-width: 400;
+                                      -fx-padding: 10;
+                                      -fx-font-size: 13px;
+                                      -fx-background-radius: 8;
+                                      -fx-border-color: #90CAF9;
+                                      -fx-border-radius: 8;
+                                      -fx-border-width: 1.5;"/>
+                </VBox>
+
+                <VBox spacing="5" alignment="CENTER_LEFT" maxWidth="400">
+                    <Label text="Blood Group"
+                           style="-fx-font-size: 12px;
+                                  -fx-text-fill: #5B7FA6;"/>
+                    <ComboBox fx:id="bloodGroupBox"
+                              promptText="Select Blood Group"
+                              style="-fx-pref-width: 400;"/>
+                </VBox>
+
+                <VBox spacing="5" alignment="CENTER_LEFT" maxWidth="400">
+                    <Label text="Phone"
+                           style="-fx-font-size: 12px;
+                                  -fx-text-fill: #5B7FA6;"/>
+                    <TextField fx:id="phoneField"
+                               promptText="Enter 11 Digit Phone Number"
+                               style="-fx-pref-width: 400;
+                                      -fx-padding: 10;
+                                      -fx-font-size: 13px;
+                                      -fx-background-radius: 8;
+                                      -fx-border-color: #90CAF9;
+                                      -fx-border-radius: 8;
+                                      -fx-border-width: 1.5;"/>
+                </VBox>
+
+                <VBox spacing="5" alignment="CENTER_LEFT" maxWidth="400">
+                    <Label text="Doctor"
+                           style="-fx-font-size: 12px;
+                                  -fx-text-fill: #5B7FA6;"/>
+                    <ComboBox fx:id="doctorBox"
+                              promptText="Select Doctor"
+                              style="-fx-pref-width: 400;"/>
+                </VBox>
+
+                <Label fx:id="errorLabel"
+                       text=""
+                       style="-fx-text-fill: #E53935;
+                              -fx-font-size: 12px;"/>
+
+                <Button text="✔   Submit Patient"
+                        onAction="#handleSubmit"
+                        style="-fx-background-color: #1A3C5E;
+                               -fx-text-fill: white;
+                               -fx-font-size: 15px;
+                               -fx-font-weight: bold;
+                               -fx-padding: 14;
+                               -fx-background-radius: 8;
+                               -fx-pref-width: 400;
+                               -fx-cursor: hand;"/>
+
+                <Label text="HAPS v1.0"
+                       style="-fx-text-fill: #90CAF9;
+                              -fx-font-size: 11px;"/>
+
+            </VBox>
+        </StackPane>
+    </ScrollPane>
+</StackPane>

@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<StackPane xmlns="http://javafx.com/javafx/17"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.hospital.DashboardController"
+           style="-fx-background-color: linear-gradient(to bottom right, #E3F2FD, #FFFFFF);">
+
+    <VBox alignment="CENTER" spacing="22"
+          style="-fx-background-color: white;
+                 -fx-padding: 50;
+                 -fx-background-radius: 20;
+                 -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 25, 0, 0, 8);
+                 -fx-max-width: 650;
+                 -fx-max-height: 780;">
+
+        <Label text="✚"
+               style="-fx-font-size: 50px;
+                      -fx-text-fill: #E53935;"/>
+
+        <Label text="HOSPITAL APPOINTMENT PRIORITY SYSTEM"
+               style="-fx-font-size: 19px;
+                      -fx-font-weight: bold;
+                      -fx-text-fill: #1A3C5E;
+                      -fx-wrap-text: true;
+                      -fx-text-alignment: center;"/>
+
+        <Label text="Welcome, HAPS Admin"
+               style="-fx-font-size: 15px;
+                      -fx-text-fill: #5B7FA6;"/>
+
+        <Label fx:id="dateLabel"
+               text=""
+               style="-fx-font-size: 13px;
+                      -fx-text-fill: #90CAF9;"/>
+
+        <Separator style="-fx-opacity: 0.3;"/>
+
+        <HBox spacing="15" alignment="CENTER">
+
+            <VBox alignment="CENTER" spacing="6"
+                  style="-fx-background-color: #1A3C5E;
+                         -fx-background-radius: 12;
+                         -fx-padding: 20 30 20 30;
+                         -fx-min-width: 165;
+                         -fx-max-width: 165;">
+                <Label text="TOTAL"
+                       style="-fx-font-size: 12px;
+                              -fx-text-fill: #90CAF9;
+                              -fx-font-weight: bold;"/>
+                <Label fx:id="totalLabel"
+                       text="0"
+                       style="-fx-font-size: 30px;
+                              -fx-font-weight: bold;
+                              -fx-text-fill: white;"/>
+                <Label text="Patients"
+                       style="-fx-font-size: 11px;
+                              -fx-text-fill: #90CAF9;"/>
+            </VBox>
+
+            <VBox alignment="CENTER" spacing="6"
+                  style="-fx-background-color: #E53935;
+                         -fx-background-radius: 12;
+                         -fx-padding: 20 30 20 30;
+                         -fx-min-width: 165;
+                         -fx-max-width: 165;">
+                <Label text="EMERGENCY"
+                       style="-fx-font-size: 12px;
+                              -fx-text-fill: #FFCDD2;
+                              -fx-font-weight: bold;"/>
+                <Label fx:id="emergencyLabel"
+                       text="0"
+                       style="-fx-font-size: 30px;
+                              -fx-font-weight: bold;
+                              -fx-text-fill: white;"/>
+                <Label text="Patients"
+                       style="-fx-font-size: 11px;
+                              -fx-text-fill: #FFCDD2;"/>
+            </VBox>
+
+            <VBox alignment="CENTER" spacing="6"
+                  style="-fx-background-color: #2E7D32;
+                         -fx-background-radius: 12;
+                         -fx-padding: 20 30 20 30;
+                         -fx-min-width: 165;
+                         -fx-max-width: 165;">
+                <Label text="NORMAL"
+                       style="-fx-font-size: 12px;
+                              -fx-text-fill: #C8E6C9;
+                              -fx-font-weight: bold;"/>
+                <Label fx:id="normalLabel"
+                       text="0"
+                       style="-fx-font-size: 30px;
+                              -fx-font-weight: bold;
+                              -fx-text-fill: white;"/>
+                <Label text="Patients"
+                       style="-fx-font-size: 11px;
+                              -fx-text-fill: #C8E6C9;"/>
+            </VBox>
+
+        </HBox>
+
+        <Separator style="-fx-opacity: 0.3;"/>
+
+        <VBox spacing="12" alignment="CENTER">
+
+            <Button text="➕   Add Patient"
+                    onAction="#handleAddPatient"
+                    style="-fx-background-color: #1A3C5E;
+                           -fx-text-fill: white;
+                           -fx-font-size: 15px;
+                           -fx-font-weight: bold;
+                           -fx-padding: 14;
+                           -fx-background-radius: 8;
+                           -fx-pref-width: 380;
+                           -fx-cursor: hand;"/>
+
+            <Button text="📋   View Patients"
+                    onAction="#handleViewPatients"
+                    style="-fx-background-color: #1A3C5E;
+                           -fx-text-fill: white;
+                           -fx-font-size: 15px;
+                           -fx-font-weight: bold;
+                           -fx-padding: 14;
+                           -fx-background-radius: 8;
+                           -fx-pref-width: 380;
+                           -fx-cursor: hand;"/>
+
+            <Button text="📊   View Reports"
+                    onAction="#handleViewReports"
+                    style="-fx-background-color: #1A3C5E;
+                           -fx-text-fill: white;
+                           -fx-font-size: 15px;
+                           -fx-font-weight: bold;
+                           -fx-padding: 14;
+                           -fx-background-radius: 8;
+                           -fx-pref-width: 380;
+                           -fx-cursor: hand;"/>
+
+            <Button text="🚪   Logout"
+                    onAction="#handleLogout"
+                    style="-fx-background-color: #E53935;
+                           -fx-text-fill: white;
+                           -fx-font-size: 15px;
+                           -fx-font-weight: bold;
+                           -fx-padding: 14;
+                           -fx-background-radius: 8;
+                           -fx-pref-width: 380;
+                           -fx-cursor: hand;"/>
+
+        </VBox>
+
+        <Label text="HAPS v1.0"
+               style="-fx-text-fill: #90CAF9;
+                      -fx-font-size: 12px;"/>
+
+    </VBox>
+
+</StackPane>

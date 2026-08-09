@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<StackPane xmlns="http://javafx.com/javafx/17"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.hospital.SignUpController"
+           style="-fx-background-color: linear-gradient(to bottom right, #E3F2FD, #FFFFFF);">
+
+    <VBox alignment="CENTER" spacing="14"
+          style="-fx-background-color: white;
+                 -fx-padding: 40;
+                 -fx-background-radius: 20;
+                 -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 25, 0, 0, 8);
+                 -fx-max-width: 450;
+                 -fx-max-height: 680;">
+
+        <Label text="✚"
+               style="-fx-font-size: 42px;
+                      -fx-text-fill: #E53935;"/>
+
+        <Label text="RELATIVE SIGN UP"
+               style="-fx-font-size: 18px;
+                      -fx-font-weight: bold;
+                      -fx-text-fill: #1A3C5E;"/>
+
+        <Separator style="-fx-background-color: #1A3C5E;
+                          -fx-opacity: 0.4;
+                          -fx-pref-width: 350;"/>
+
+        <VBox spacing="12" alignment="CENTER">
+
+            <TextField fx:id="usernameField"
+                       promptText="Choose a Username"
+                       style="-fx-padding: 12;
+                              -fx-font-size: 13px;
+                              -fx-background-radius: 8;
+                              -fx-border-color: #90CAF9;
+                              -fx-border-radius: 8;
+                              -fx-border-width: 1.5;
+                              -fx-pref-width: 350;"/>
+
+            <PasswordField fx:id="passwordField"
+                           promptText="Choose a Password"
+                           style="-fx-padding: 12;
+                                  -fx-font-size: 13px;
+                                  -fx-background-radius: 8;
+                                  -fx-border-color: #90CAF9;
+                                  -fx-border-radius: 8;
+                                  -fx-border-width: 1.5;
+                                  -fx-pref-width: 350;"/>
+
+            <TextField fx:id="phoneField"
+                       promptText="Enter 11 Digit Phone Number"
+                       style="-fx-padding: 12;
+                              -fx-font-size: 13px;
+                              -fx-background-radius: 8;
+                              -fx-border-color: #90CAF9;
+                              -fx-border-radius: 8;
+                              -fx-border-width: 1.5;
+                              -fx-pref-width: 350;"/>
+
+            <TextField fx:id="emailField"
+                       promptText="Enter Email Address"
+                       style="-fx-padding: 12;
+                              -fx-font-size: 13px;
+                              -fx-background-radius: 8;
+                              -fx-border-color: #90CAF9;
+                              -fx-border-radius: 8;
+                              -fx-border-width: 1.5;
+                              -fx-pref-width: 350;"/>
+
+            <!-- NEW: Patient ID Field -->
+            <TextField fx:id="patientIdField"
+                       promptText="Enter Patient ID (e.g. E-001)"
+                       style="-fx-padding: 12;
+                              -fx-font-size: 13px;
+                              -fx-background-radius: 8;
+                              -fx-border-color: #EF9A9A;
+                              -fx-border-radius: 8;
+                              -fx-border-width: 1.5;
+                              -fx-pref-width: 350;"/>
+
+            <Label text="⚕ Patient ID is provided by hospital reception"
+                   style="-fx-font-size: 11px;
+                          -fx-text-fill: #90A4AE;
+                          -fx-font-style: italic;"/>
+
+        </VBox>
+
+        <Label fx:id="errorLabel"
+               text=""
+               style="-fx-text-fill: #E53935;
+                      -fx-font-size: 12px;
+                      -fx-wrap-text: true;"
+               maxWidth="350"/>
+
+        <Button text="✔  Create Account"
+                onAction="#handleSignUp"
+                style="-fx-background-color: #1A3C5E;
+                       -fx-text-fill: white;
+                       -fx-font-size: 14px;
+                       -fx-font-weight: bold;
+                       -fx-padding: 13;
+                       -fx-background-radius: 8;
+                       -fx-pref-width: 350;
+                       -fx-cursor: hand;"/>
+
+        <Hyperlink text="Already have an account? Login here"
+                   onAction="#goToLogin"
+                   style="-fx-text-fill: #1A3C5E;
+                          -fx-font-size: 12px;
+                          -fx-font-weight: bold;"/>
+
+        <Label text="HAPS v1.0"
+               style="-fx-text-fill: #90CAF9;
+                      -fx-font-size: 11px;"/>
+
+    </VBox>
+
+</StackPane>

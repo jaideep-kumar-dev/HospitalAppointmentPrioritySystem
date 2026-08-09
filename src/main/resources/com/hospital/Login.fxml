@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.image.*?>
+
+<StackPane xmlns="http://javafx.com/javafx/17"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.hospital.LoginController"
+           style="-fx-background-color: linear-gradient(to bottom right, #E3F2FD, #FFFFFF);">
+
+    <VBox alignment="CENTER" spacing="15"
+          style="-fx-background-color: white;
+                 -fx-padding: 45;
+                 -fx-background-radius: 20;
+                 -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 25, 0, 0, 8);
+                 -fx-max-width: 450;
+                 -fx-max-height: 520;">
+
+
+        <Label text="✚"
+               style="-fx-font-size: 52px;
+              -fx-text-fill: #E53935;"/>
+
+
+        <Label text="HOSPITAL APPOINTMENT"
+               style="-fx-font-size: 18px;
+                      -fx-font-weight: bold;
+                      -fx-text-fill: #1A3C5E;"/>
+
+        <Label text="PRIORITY SYSTEM"
+               style="-fx-font-size: 16px;
+                      -fx-font-weight: bold;
+                      -fx-text-fill: #1A3C5E;"/>
+
+
+        <Separator style="-fx-background-color: #1A3C5E;
+                          -fx-opacity: 0.4;
+                          -fx-pref-width: 350;"/>
+
+        <VBox spacing="12" alignment="CENTER">
+
+
+            <TextField fx:id="usernameField"
+                       promptText="Enter Username"
+                       style="-fx-padding: 12;
+                              -fx-font-size: 13px;
+                              -fx-background-radius: 8;
+                              -fx-border-color: #90CAF9;
+                              -fx-border-radius: 8;
+                              -fx-border-width: 1.5;
+                              -fx-pref-width: 350;"/>
+
+            <StackPane>
+                <PasswordField fx:id="passwordField"
+                               promptText="Enter Password"
+                               style="-fx-padding: 12;
+                                      -fx-font-size: 13px;
+                                      -fx-background-radius: 8;
+                                      -fx-border-color: #90CAF9;
+                                      -fx-border-radius: 8;
+                                      -fx-border-width: 1.5;
+                                      -fx-pref-width: 350;"/>
+
+                <TextField fx:id="passwordVisible"
+                           promptText="Enter Password"
+                           visible="false"
+                           style="-fx-padding: 12;
+                                  -fx-font-size: 13px;
+                                  -fx-background-radius: 8;
+                                  -fx-border-color: #90CAF9;
+                                  -fx-border-radius: 8;
+                                  -fx-border-width: 1.5;
+                                  -fx-pref-width: 350;"/>
+
+                <Button text="👁"
+                        onAction="#togglePassword"
+                        style="-fx-background-color: transparent;
+                               -fx-cursor: hand;
+                               -fx-font-size: 14px;"
+                        StackPane.alignment="CENTER_RIGHT"
+                        translateX="-10"/>
+            </StackPane>
+
+        </VBox>
+
+        <Button text="LOGIN"
+                onAction="#handleLogin"
+                style="-fx-background-color: #1A3C5E;
+                       -fx-text-fill: white;
+                       -fx-font-size: 14px;
+                       -fx-font-weight: bold;
+                       -fx-padding: 13;
+                       -fx-background-radius: 8;
+                       -fx-pref-width: 350;
+                       -fx-cursor: hand;"/>
+
+        <Hyperlink fx:id="forgotPasswordLink"
+                   text="Forgot Password?"
+                   onAction="#handleForgotPassword"
+                   style="-fx-text-fill: #5B7FA6;
+                          -fx-font-size: 12px;"/>
+
+        <Label fx:id="errorLabel"
+               text=""
+               style="-fx-text-fill: #E53935;
+                      -fx-font-size: 12px;"/>
+
+        <Hyperlink text="New user? Sign Up here"
+                   onAction="#goToSignUp"
+                   style="-fx-text-fill: #1A3C5E;
+                          -fx-font-size: 12px;
+                          -fx-font-weight: bold;"/>
+
+        <Label text="HAPS v1.0"
+               style="-fx-text-fill: #90CAF9;
+                      -fx-font-size: 11px;"/>
+
+    </VBox>
+
+</StackPane>
